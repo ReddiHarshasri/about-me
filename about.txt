@@ -1,0 +1,4 @@
+Name:R.Harsha Sri
+Course:BCA
+One thing about GotHub:
+GitHub is a platform for hosting and sharing code, enabling collaboration through version control using Git.
